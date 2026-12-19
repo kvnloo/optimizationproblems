@@ -103,6 +103,8 @@ def test_is_excluded_row():
     for comment in (
         "The bound is not withdrawn and may be recoverable from v2.",
         "Unconditional. The bound is not withdrawn.",
+        "Submitted as v4 (superseding withdrawn 1.40 submission) and marked `*`.",
+        "Unconditional, superseding the withdrawn v1 bound.",
         "Unconditional: lowest zero. Optimal assuming RH.",
         "All 72 lemmas re-proved from conditional-copy proofs.",
         "Zero external hypotheses, disproves the conjecture.",
